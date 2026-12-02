@@ -1,31 +1,31 @@
 {
   "coverage": [
     {
-      "checked_at": "2026-12-02T02:44:52+00:00",
-      "detail": "7 directly captured CDE records. Last successful capture: 2026-10-30T11:02:20.273Z. GitHub-hosted browser checks could not reach the CDE search form. The scheduled local-browser check is the update route. Retained records have their original capture dates; this is not a fresh no-change result.",
+      "checked_at": "2026-12-02T13:55:14Z",
+      "detail": "7 directly captured CDE records. Last successful capture: 2026-10-30T11:02:20.273Z. The local browser inventory exposes Chrome only, with no in-app browser. The configured local CDE check could not run. No fresh registry observations or no-change claim. All existing records and original observed_at timestamps retained; last successful capture remains 2026-10-30T11:02:20.273Z. ChiCTR remains unverified.",
       "source": "China CDE / NMPA",
-      "status": "Local browser capture available; hosted automation blocked"
+      "status": "DEGRADED — local in-app browser unavailable; last verified capture retained"
     },
     {
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "detail": "2 matching trials. POST search with separate aliases and pagination, GET details. Undocumented public-portal API; schema validated each run. Results availability monitored; full document contents not monitored.",
       "source": "EU CTIS",
       "status": "verified: discovery + details"
     },
     {
-      "checked_at": "2026-12-02T02:45:43+00:00",
-      "detail": "12 matching studies with explicit non-US sites; API v2, all pages checked",
+      "checked_at": "2026-12-02T13:55:29+00:00",
+      "detail": "13 matching studies with explicit non-US sites; API v2, all pages checked",
       "source": "ClinicalTrials.gov",
       "status": "verified: discovery + details"
     },
     {
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "detail": "2/2 known records read. New-trial discovery unsupported. ",
       "source": "Japan jRCT",
       "status": "verified: known records only"
     },
     {
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "detail": "0/1 known records read. New-trial discovery unsupported. HTTP Error 405: Not Allowed",
       "source": "China ChiCTR",
       "status": "DEGRADED / FAILED"
@@ -5805,6 +5805,254 @@
           "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=bd45587471424e87b9589f58d127645c"
         }
       ]
+    },
+    {
+      "before": {
+        "China CDE / NMPA:CTR20263911": {
+          "completion": "国内：登记人暂未填写该信息；",
+          "countries": [
+            "China"
+          ],
+          "eligibility": {
+            "exclusion": "1 既往接受过手术以外的抗胶质瘤治疗（化疗、放疗、靶向、免疫等）。 2 同时参与另一项干预性研究。 3 随机前4周内重大手术或切口未愈。 4 随机前1周内使用类固醇治疗胶质瘤（生理剂量≤10 mg泼尼松/天除外）。 5 高风险因素：肿瘤累及脑干或未控制的癫痫。 6 有显著临床意义的神经功能或认知缺陷。 7 合并或5年内有其他恶性肿瘤（已根治的皮肤基底/鳞状细胞癌、原位癌等除外）。 8 活动性肝病；HBsAg/HBcAb阳性时HBV DNA≤10000拷贝/mL或2000 IU/mL可入组；HCV抗体阳性时HCV RNA阴性可入组。 9 HIV感染者。 10 随机前1周内活动性感染或不明原因发热≥38.5℃。 11 心脏功能异常：女性QTcF>470 msec或男性>450 msec；或有临床意义的心律失常、心血管疾病（包括6个月内心肌梗死、不稳定性心绞痛、NYHA≥Ⅱ级心衰、LVEF<50%、不可控高血压等）。 12 妊娠或哺乳期女性。 13 随机前6个月内有症状性脑卒中。 14 已知对HMPL-306过敏。 15 随机前使用UGT1A1/UGT1A3抑制剂<1周或5个半衰期（以长者为准）；CYP3A强诱导剂<2周或5个半衰期。 16 存在影响药物吸收的疾病（活动性胃肠病、胃溃疡、慢性腹泻、吞咽困难、胃切除术后、胃瘫、短肠综合征等）。 17 研究者判断不适合入组的其他疾病或异常。",
+            "inclusion": "1 自愿签署知情同意书（ICF），愿意遵守研究要求。 2 年龄≥18周岁。 3 基于WHO 2021标准，患有2级少突胶质细胞瘤或星形细胞瘤。 4 确认存在IDH1 R132或IDH2 R172突变，已获得1p/19q状态。 5 既往至少接受1次胶质瘤手术，未接受过化疗或放疗等其他抗胶质瘤治疗。 6 研究者评估无高风险特征，无需立即化疗或放疗。 7 经BIRC确认存在可测量非增强病灶（≥1cm×1cm）。 8 KPS评分≥80。 9 预期生存期≥12个月。 10 骨髓功能充分：ANC≥1.5×10？/L，Hb≥90 g/L，PLT≥100×10？/L。 11 肝功能正常：总胆红素≤1.5×ULN，ALT/AST≤2.5×ULN（Gilbert综合征≤3×ULN）。 12 肾功能正常：肌酐清除率≥50 mL/min或血肌酐≤1.5×ULN。 13 凝血功能正常：INR≤1.5，APTT≤1.5×ULN。 14 既往手术毒性恢复至≤1级或稳定。 15 有生育能力女性采取高效避孕措施，给药前7天妊娠试验阴性。 16 男性参与者须使用避孕套并避免捐精。"
+          },
+          "enrollment": {
+            "actual": "国内: 登记人暂未填写该信息；",
+            "enrolled": "国内: 登记人暂未填写该信息；",
+            "target": "国内: 210 ；"
+          },
+          "indications": [
+            "仅接受过手术治疗的IDH突变的术后残留或复发性2级星形细胞瘤或少突胶质细胞瘤"
+          ],
+          "interventions": "HMPL-306片 曾用名:",
+          "outcomes": {
+            "primary": "序号 指标 评价时间 终点指标选择 1 盲态独立评审委员会（BIRC）评估的无进展生存期（PFS） 研究期间 有效性指标",
+            "secondary": "序号 指标 评价时间 终点指标选择 1 评价HMPL-306对比安慰剂治疗参与者的至下一次治疗时间（TTNI） 研究期间 有效性指标 2 由BIRC评估，基于肿瘤体积评价HMPL-306对比安慰剂治疗参与者的肿瘤生长速率（TGR） 研究期间 有效性指标 3 评价HMPL-306的安全性和耐受性 研究期间 安全性指标 4 由研究者评估，评价HMPL-306对比安慰剂治疗参与者的PFS 研究期间 有效性指标 5 由BIRC和研究者根据RANO 2.0标准评估，评价HMPL-306对比安慰剂治疗参与者的客观缓解率（ORR）、至缓解时间（TTR）、缓解持续时间（DoR）、疾病控制率（DCR）、完全缓解与部分缓解（CR+PR）的比例、至CR+PR时间和CR+PR持续时间 研究期间 有效性指标 6 评价HMPL-306对比安慰剂治疗参与者的总生存期（OS） 研究期间 有效性指标 7 通过癌症治疗功能评估-脑（FACT-Br）问卷，评价HMPL-306对比安慰剂治疗参与者的健康相关生活质量（HRQoL） 研究期间 安全性指标 8 评价HMPL-306治疗参与者的药代动力学（PK）特征 研究期间 有效性指标+安全性指标"
+          },
+          "phase": [
+            "III期"
+          ],
+          "primary_completion": "",
+          "results": "",
+          "start": "国内：登记人暂未填写该信息；",
+          "status": "进行中 尚未招募",
+          "title": "一项评价HMPL-306在携带IDH1或IDH2突变的术后残留或复发性2级脑胶质瘤参与者中的有效性和安全性的随机、双盲、安慰剂对照、多中心III期研究"
+        }
+      },
+      "changes": [
+        "title",
+        "indications",
+        "phase",
+        "status",
+        "enrollment",
+        "countries",
+        "start",
+        "primary_completion",
+        "completion",
+        "outcomes",
+        "eligibility",
+        "interventions",
+        "results"
+      ],
+      "guid": "6282442f43e823c532b7fa76da2dc131825f0dc03a0dba413b7a3c40de4ba0c5",
+      "key": "id:CTR20263911",
+      "kind": "Material change",
+      "observed": "2026-12-02T13:55:29+00:00",
+      "records": [
+        {
+          "assets": [
+            "HMPL-306"
+          ],
+          "checked_at": "2026-12-02T13:55:29+00:00",
+          "completion": "2032-09",
+          "countries": [
+            "China"
+          ],
+          "eligibility": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n1. Have fully understood this study and voluntarily signed the ICF, willing to complete the planned visits, treatments, procedures, and laboratory tests during the study period;\n2. Age ≥18 years old;\n3. Patients with grade 2 oligodendroglioma or grade 2 astrocytoma;\n4. Have confirmed presence of IDH1 or IDH2 gene mutation, and obtained chromosome 1p/19q status;\n5. Have undergone at least 1 glioma surgery and have not received any other anti-glioma treatments, including chemotherapy and radiotherapy;\n6. Confirmed by BIRC, at least 1 measurable non-enhancing lesion meeting RANO 2.0 criteria using two-dimensional magnetic resonance imaging (MRI) measurement at screening;\n7. KPS ≥80;\n8. As judged by the investigator, life expectancy of ≥12 months;\n9. Adequate bone marrow, hepatic, renal, and coagulation function\n\nExclusion Criteria:\n\n1. Previously received any other anti-glioma treatment except for surgery, including chemotherapy, radiotherapy, targeted therapy, immunotherapy, or biological therapy, etc.;\n2. Participants assessed by the investigator as having high-risk factors, including but not limited to tumor involvement of the brainstem, or uncontrolled epilepsy;\n3. Participants with concurrent other malignant tumors or a history of other malignant tumors within 5 years prior to randomization (excluding cured basal or squamous cell carcinoma of the skin, carcinoma in situ of the cervix, and ductal carcinoma in situ of the breast, etc.);\n4. Women who are pregnant (positive pregnancy test before medication) or breastfeeding;\n5. Known allergy to any component of HMPL-306;\n6. Administration of uridine diphosphate glucuronosyltransferase (UGT) 1A1 inhibitors or UGT1A3 inhibitors less than 1 week or 5 half-lives (whichever is longer) prior to randomization; administration of strong inducers of CYP3A less than 2 weeks or 5 half-lives (whichever is longer) prior to randomization;\n7. Presence of diseases or conditions that affect drug absorption;\n8. Participants will be excluded if there is any other disease, mental abnormality, metabolic abnormality, physical examination abnormality, or laboratory parameter abnormality of significant clinical significance, etc., which, in the investigator's judgment, may affect the participant's compliance, or place the participant at high risk, or affect the interpretation of study results, or if there is reason to suspect that the participant has a disease or condition unsuitable for the use of the study drug.",
+            "healthyVolunteers": false,
+            "minimumAge": "18 Years",
+            "sex": "ALL",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "enrollment": {
+            "count": 210,
+            "type": "ESTIMATED"
+          },
+          "id": "NCT07912398",
+          "ids": [
+            "NCT07912398"
+          ],
+          "indications": [
+            "Grade 2 Astrocytoma or Oligodendroglioma With an IDH1 or IDH2 Mutation"
+          ],
+          "interventions": [
+            {
+              "armGroupLabels": [
+                "Ranosidenib tablet"
+              ],
+              "description": "Participants meeting all enrollment eligibility criteria will be randomized in a 1:1 ratio to receive Ranosidenib or placebo matched to Ranosidenib administered orally once daily (QD). Participants in Ranosidenib group will receive Ranosidenib 250 mg administered orally once daily (QD). Participants will continue to receive study drug treatment in 28-day cycles until BIRC-confirmed PD, death, occurrence of intolerable toxicity, et al, whichever occurs first.",
+              "name": "Ranosidenib tablet",
+              "otherNames": [
+                "HMPL-306 tablet"
+              ],
+              "type": "DRUG"
+            },
+            {
+              "armGroupLabels": [
+                "Placebo"
+              ],
+              "description": "Participants meeting all enrollment eligibility criteria will be randomized in a 1:1 ratio to receive Ranosidenib or placebo matched to Ranosidenib administered orally once daily (QD). Participants in placebo group will receive placebo matched to Ranosidenib administered orally once daily (QD). Participants will continue to receive study drug treatment in 28-day cycles until BIRC-confirmed PD, death, occurrence of intolerable toxicity, et al, whichever occurs first.\n\nParticipants in the placebo group with BIRC-confirmed PD, after evaluation, may cross over to the Ranosidenib group to receive Ranosidenib treatment.",
+              "name": "Placebo",
+              "type": "DRUG"
+            }
+          ],
+          "outcomes": {
+            "primaryOutcomes": [
+              {
+                "description": "PFS(progression-free survival ):The time from the date of randomization to the date of first disease progression (PD) confirmed by BIRC(Blinded Independent Review Committee) or death from any cause",
+                "measure": "PFS assessed by BIRC (according to Response Assessment in Neuro-Oncology [RANO] 2.0 criteria)",
+                "timeFrame": "Up to approximately 30 months"
+              }
+            ],
+            "secondaryOutcomes": [
+              {
+                "description": "TTNI(time to next intervention ):The time from the date of randomization to the date of first initiation of any subsequent anti-tumor therapy or all-cause death",
+                "measure": "TTNI",
+                "timeFrame": "Up to approximately 36 months"
+              },
+              {
+                "description": "TGR( tumor growth rate) :The time from the date of randomization to the date of first disease progression (PD) confirmed by BIRC or death from any cause",
+                "measure": "TGR",
+                "timeFrame": "every 6months,up to approximately 30 months"
+              },
+              {
+                "description": "Treatment-emergent adverse events (TEAEs) are defined as all adverse medical events that occur after participants receive the investigational medicinal product, which may manifest as symptoms, signs, diseases, or laboratory abnormalities, but are not necessarily causally related to the investigational medicinal product.",
+                "measure": "TEAEs",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "PFS ( progression-free survival) : the time from the date of randomization to the date of first PD confirmed by investigators or all-cause death",
+                "measure": "PFS assessed by Investigator",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "ORR(objective response rate),defined as the proportion of participants with best overall response of complete response (CR), partial response (PR), and minor response (MR)",
+                "measure": "ORR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "DCR(disease control rate), defined as the proportion of participants with best overall response of CR(complete response), PR(partial response), MR(minor response), and SD(Stable Disease )",
+                "measure": "DCR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "TTR(the time to response), defined as the time from the date of randomization to the date of first documented CR(complete response), PR(partial response), MR(minor response)",
+                "measure": "TTR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "DoR( duration of response), defined as the time from the date of first documented CR(complete response), PR(partial response), MR(minor response) to the date of first documented PD(Disease Progression) or death",
+                "measure": "DoR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "CR+PR rate(the proportion of complete response and partial response), defined as the proportion of participants with best overall response of CR(complete response), and PR(partial response)",
+                "measure": "(CR+PR) Rate",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Time to CR+PR, defined as the time from the date of randomization to the date of first documented CR(complete response), or PR(partial response)",
+                "measure": "Time to CR+PR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Duration of CR+PR, defined as the time from the date of first documented CR or PR to the date of first documented PD or death from any cause, whichever occurs first",
+                "measure": "Duration of CR+PR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Overall survival (OS) :the time from the date of randomization to the date of all-cause death",
+                "measure": "OS",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "The health-related quality of life (HRQoL) will be evaluated using the Functional Assessment of Cancer Therapy-Brain (FACT-Br) questionnaire in participants treated with HMPL-306 versus placebo",
+                "measure": "HRQoL (health-related quality of life)assessed by the FACT-Br (Functional Assessment of Cancer Therapy-Brain)questionnaire",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Plasma drug concentrations at each sampling time point",
+                "measure": "PK characteristics(plasma drug concentrations at each sampling time point)",
+                "timeFrame": "Up to approximately 6 months"
+              }
+            ]
+          },
+          "phase": [
+            "PHASE3"
+          ],
+          "posted": "2026-11-03",
+          "primary_completion": "2032-03",
+          "protocol": "2026-306-00CH1",
+          "registered": "2026-10-19",
+          "results": false,
+          "source": "ClinicalTrials.gov",
+          "start": "2026-11-20",
+          "status": "RECRUITING",
+          "title": "Ranosidenib (HMPL-306) in Participants With Postoperative Residual or Recurrent Grade 2 Glioma Harboring IDH1 or IDH2 Mutations (RANOVA)",
+          "updated": "2026-12-02",
+          "url": "https://clinicaltrials.gov/study/NCT07912398"
+        },
+        {
+          "assets": [
+            "HMPL-306"
+          ],
+          "checked_at": "2026-10-30T11:02:00.644Z",
+          "completion": "国内：登记人暂未填写该信息；",
+          "countries": [
+            "China"
+          ],
+          "eligibility": {
+            "exclusion": "1 既往接受过手术以外的抗胶质瘤治疗（化疗、放疗、靶向、免疫等）。 2 同时参与另一项干预性研究。 3 随机前4周内重大手术或切口未愈。 4 随机前1周内使用类固醇治疗胶质瘤（生理剂量≤10 mg泼尼松/天除外）。 5 高风险因素：肿瘤累及脑干或未控制的癫痫。 6 有显著临床意义的神经功能或认知缺陷。 7 合并或5年内有其他恶性肿瘤（已根治的皮肤基底/鳞状细胞癌、原位癌等除外）。 8 活动性肝病；HBsAg/HBcAb阳性时HBV DNA≤10000拷贝/mL或2000 IU/mL可入组；HCV抗体阳性时HCV RNA阴性可入组。 9 HIV感染者。 10 随机前1周内活动性感染或不明原因发热≥38.5℃。 11 心脏功能异常：女性QTcF>470 msec或男性>450 msec；或有临床意义的心律失常、心血管疾病（包括6个月内心肌梗死、不稳定性心绞痛、NYHA≥Ⅱ级心衰、LVEF<50%、不可控高血压等）。 12 妊娠或哺乳期女性。 13 随机前6个月内有症状性脑卒中。 14 已知对HMPL-306过敏。 15 随机前使用UGT1A1/UGT1A3抑制剂<1周或5个半衰期（以长者为准）；CYP3A强诱导剂<2周或5个半衰期。 16 存在影响药物吸收的疾病（活动性胃肠病、胃溃疡、慢性腹泻、吞咽困难、胃切除术后、胃瘫、短肠综合征等）。 17 研究者判断不适合入组的其他疾病或异常。",
+            "inclusion": "1 自愿签署知情同意书（ICF），愿意遵守研究要求。 2 年龄≥18周岁。 3 基于WHO 2021标准，患有2级少突胶质细胞瘤或星形细胞瘤。 4 确认存在IDH1 R132或IDH2 R172突变，已获得1p/19q状态。 5 既往至少接受1次胶质瘤手术，未接受过化疗或放疗等其他抗胶质瘤治疗。 6 研究者评估无高风险特征，无需立即化疗或放疗。 7 经BIRC确认存在可测量非增强病灶（≥1cm×1cm）。 8 KPS评分≥80。 9 预期生存期≥12个月。 10 骨髓功能充分：ANC≥1.5×10？/L，Hb≥90 g/L，PLT≥100×10？/L。 11 肝功能正常：总胆红素≤1.5×ULN，ALT/AST≤2.5×ULN（Gilbert综合征≤3×ULN）。 12 肾功能正常：肌酐清除率≥50 mL/min或血肌酐≤1.5×ULN。 13 凝血功能正常：INR≤1.5，APTT≤1.5×ULN。 14 既往手术毒性恢复至≤1级或稳定。 15 有生育能力女性采取高效避孕措施，给药前7天妊娠试验阴性。 16 男性参与者须使用避孕套并避免捐精。"
+          },
+          "enrollment": {
+            "actual": "国内: 登记人暂未填写该信息；",
+            "enrolled": "国内: 登记人暂未填写该信息；",
+            "target": "国内: 210 ；"
+          },
+          "id": "CTR20263911",
+          "ids": [
+            "CTR20263911"
+          ],
+          "indications": [
+            "仅接受过手术治疗的IDH突变的术后残留或复发性2级星形细胞瘤或少突胶质细胞瘤"
+          ],
+          "interventions": "HMPL-306片 曾用名:",
+          "outcomes": {
+            "primary": "序号 指标 评价时间 终点指标选择 1 盲态独立评审委员会（BIRC）评估的无进展生存期（PFS） 研究期间 有效性指标",
+            "secondary": "序号 指标 评价时间 终点指标选择 1 评价HMPL-306对比安慰剂治疗参与者的至下一次治疗时间（TTNI） 研究期间 有效性指标 2 由BIRC评估，基于肿瘤体积评价HMPL-306对比安慰剂治疗参与者的肿瘤生长速率（TGR） 研究期间 有效性指标 3 评价HMPL-306的安全性和耐受性 研究期间 安全性指标 4 由研究者评估，评价HMPL-306对比安慰剂治疗参与者的PFS 研究期间 有效性指标 5 由BIRC和研究者根据RANO 2.0标准评估，评价HMPL-306对比安慰剂治疗参与者的客观缓解率（ORR）、至缓解时间（TTR）、缓解持续时间（DoR）、疾病控制率（DCR）、完全缓解与部分缓解（CR+PR）的比例、至CR+PR时间和CR+PR持续时间 研究期间 有效性指标 6 评价HMPL-306对比安慰剂治疗参与者的总生存期（OS） 研究期间 有效性指标 7 通过癌症治疗功能评估-脑（FACT-Br）问卷，评价HMPL-306对比安慰剂治疗参与者的健康相关生活质量（HRQoL） 研究期间 安全性指标 8 评价HMPL-306治疗参与者的药代动力学（PK）特征 研究期间 有效性指标+安全性指标"
+          },
+          "phase": [
+            "III期"
+          ],
+          "posted": "2026-10-23",
+          "primary_completion": "",
+          "protocol": "2026-306-00CH1",
+          "registered": "",
+          "results": "",
+          "source": "China CDE / NMPA",
+          "start": "国内：登记人暂未填写该信息；",
+          "status": "进行中 尚未招募",
+          "title": "一项评价HMPL-306在携带IDH1或IDH2突变的术后残留或复发性2级脑胶质瘤参与者中的有效性和安全性的随机、双盲、安慰剂对照、多中心III期研究",
+          "updated": "",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=1dd2ca7d79944823a6e2ec93268a49fd"
+        }
+      ]
     }
   ],
   "records": {
@@ -6127,7 +6375,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2026-07-16",
       "countries": [
         "Japan"
@@ -6220,7 +6468,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2022-12-30",
       "countries": [
         "China"
@@ -6326,7 +6574,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2027-02-28",
       "countries": [
         "Japan"
@@ -6439,7 +6687,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2025-02-27",
       "countries": [
         "Spain",
@@ -6562,7 +6810,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2025-01-15",
       "countries": [
         "Spain",
@@ -6709,7 +6957,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2030-12-01",
       "countries": [
         "Australia",
@@ -6987,7 +7235,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2025-03-26",
       "countries": [
         "Australia"
@@ -7174,7 +7422,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2024-08-15",
       "countries": [
         "China"
@@ -7306,7 +7554,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2032-01-10",
       "countries": [
         "China"
@@ -7438,7 +7686,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2025-07-02",
       "countries": [
         "China"
@@ -7525,7 +7773,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2027-12",
       "countries": [
         "China"
@@ -7634,7 +7882,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2029-09",
       "countries": [
         "Switzerland"
@@ -7753,11 +8001,158 @@
       "updated": "2026-09-21",
       "url": "https://clinicaltrials.gov/study/NCT07832123"
     },
+    "ClinicalTrials.gov:NCT07912398": {
+      "assets": [
+        "HMPL-306"
+      ],
+      "checked_at": "2026-12-02T13:55:29+00:00",
+      "completion": "2032-09",
+      "countries": [
+        "China"
+      ],
+      "eligibility": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n1. Have fully understood this study and voluntarily signed the ICF, willing to complete the planned visits, treatments, procedures, and laboratory tests during the study period;\n2. Age ≥18 years old;\n3. Patients with grade 2 oligodendroglioma or grade 2 astrocytoma;\n4. Have confirmed presence of IDH1 or IDH2 gene mutation, and obtained chromosome 1p/19q status;\n5. Have undergone at least 1 glioma surgery and have not received any other anti-glioma treatments, including chemotherapy and radiotherapy;\n6. Confirmed by BIRC, at least 1 measurable non-enhancing lesion meeting RANO 2.0 criteria using two-dimensional magnetic resonance imaging (MRI) measurement at screening;\n7. KPS ≥80;\n8. As judged by the investigator, life expectancy of ≥12 months;\n9. Adequate bone marrow, hepatic, renal, and coagulation function\n\nExclusion Criteria:\n\n1. Previously received any other anti-glioma treatment except for surgery, including chemotherapy, radiotherapy, targeted therapy, immunotherapy, or biological therapy, etc.;\n2. Participants assessed by the investigator as having high-risk factors, including but not limited to tumor involvement of the brainstem, or uncontrolled epilepsy;\n3. Participants with concurrent other malignant tumors or a history of other malignant tumors within 5 years prior to randomization (excluding cured basal or squamous cell carcinoma of the skin, carcinoma in situ of the cervix, and ductal carcinoma in situ of the breast, etc.);\n4. Women who are pregnant (positive pregnancy test before medication) or breastfeeding;\n5. Known allergy to any component of HMPL-306;\n6. Administration of uridine diphosphate glucuronosyltransferase (UGT) 1A1 inhibitors or UGT1A3 inhibitors less than 1 week or 5 half-lives (whichever is longer) prior to randomization; administration of strong inducers of CYP3A less than 2 weeks or 5 half-lives (whichever is longer) prior to randomization;\n7. Presence of diseases or conditions that affect drug absorption;\n8. Participants will be excluded if there is any other disease, mental abnormality, metabolic abnormality, physical examination abnormality, or laboratory parameter abnormality of significant clinical significance, etc., which, in the investigator's judgment, may affect the participant's compliance, or place the participant at high risk, or affect the interpretation of study results, or if there is reason to suspect that the participant has a disease or condition unsuitable for the use of the study drug.",
+        "healthyVolunteers": false,
+        "minimumAge": "18 Years",
+        "sex": "ALL",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "enrollment": {
+        "count": 210,
+        "type": "ESTIMATED"
+      },
+      "id": "NCT07912398",
+      "ids": [
+        "NCT07912398"
+      ],
+      "indications": [
+        "Grade 2 Astrocytoma or Oligodendroglioma With an IDH1 or IDH2 Mutation"
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Ranosidenib tablet"
+          ],
+          "description": "Participants meeting all enrollment eligibility criteria will be randomized in a 1:1 ratio to receive Ranosidenib or placebo matched to Ranosidenib administered orally once daily (QD). Participants in Ranosidenib group will receive Ranosidenib 250 mg administered orally once daily (QD). Participants will continue to receive study drug treatment in 28-day cycles until BIRC-confirmed PD, death, occurrence of intolerable toxicity, et al, whichever occurs first.",
+          "name": "Ranosidenib tablet",
+          "otherNames": [
+            "HMPL-306 tablet"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo"
+          ],
+          "description": "Participants meeting all enrollment eligibility criteria will be randomized in a 1:1 ratio to receive Ranosidenib or placebo matched to Ranosidenib administered orally once daily (QD). Participants in placebo group will receive placebo matched to Ranosidenib administered orally once daily (QD). Participants will continue to receive study drug treatment in 28-day cycles until BIRC-confirmed PD, death, occurrence of intolerable toxicity, et al, whichever occurs first.\n\nParticipants in the placebo group with BIRC-confirmed PD, after evaluation, may cross over to the Ranosidenib group to receive Ranosidenib treatment.",
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ],
+      "outcomes": {
+        "primaryOutcomes": [
+          {
+            "description": "PFS(progression-free survival ):The time from the date of randomization to the date of first disease progression (PD) confirmed by BIRC(Blinded Independent Review Committee) or death from any cause",
+            "measure": "PFS assessed by BIRC (according to Response Assessment in Neuro-Oncology [RANO] 2.0 criteria)",
+            "timeFrame": "Up to approximately 30 months"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "description": "TTNI(time to next intervention ):The time from the date of randomization to the date of first initiation of any subsequent anti-tumor therapy or all-cause death",
+            "measure": "TTNI",
+            "timeFrame": "Up to approximately 36 months"
+          },
+          {
+            "description": "TGR( tumor growth rate) :The time from the date of randomization to the date of first disease progression (PD) confirmed by BIRC or death from any cause",
+            "measure": "TGR",
+            "timeFrame": "every 6months,up to approximately 30 months"
+          },
+          {
+            "description": "Treatment-emergent adverse events (TEAEs) are defined as all adverse medical events that occur after participants receive the investigational medicinal product, which may manifest as symptoms, signs, diseases, or laboratory abnormalities, but are not necessarily causally related to the investigational medicinal product.",
+            "measure": "TEAEs",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "PFS ( progression-free survival) : the time from the date of randomization to the date of first PD confirmed by investigators or all-cause death",
+            "measure": "PFS assessed by Investigator",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "ORR(objective response rate),defined as the proportion of participants with best overall response of complete response (CR), partial response (PR), and minor response (MR)",
+            "measure": "ORR",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "DCR(disease control rate), defined as the proportion of participants with best overall response of CR(complete response), PR(partial response), MR(minor response), and SD(Stable Disease )",
+            "measure": "DCR",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "TTR(the time to response), defined as the time from the date of randomization to the date of first documented CR(complete response), PR(partial response), MR(minor response)",
+            "measure": "TTR",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "DoR( duration of response), defined as the time from the date of first documented CR(complete response), PR(partial response), MR(minor response) to the date of first documented PD(Disease Progression) or death",
+            "measure": "DoR",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "CR+PR rate(the proportion of complete response and partial response), defined as the proportion of participants with best overall response of CR(complete response), and PR(partial response)",
+            "measure": "(CR+PR) Rate",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "Time to CR+PR, defined as the time from the date of randomization to the date of first documented CR(complete response), or PR(partial response)",
+            "measure": "Time to CR+PR",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "Duration of CR+PR, defined as the time from the date of first documented CR or PR to the date of first documented PD or death from any cause, whichever occurs first",
+            "measure": "Duration of CR+PR",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "Overall survival (OS) :the time from the date of randomization to the date of all-cause death",
+            "measure": "OS",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "The health-related quality of life (HRQoL) will be evaluated using the Functional Assessment of Cancer Therapy-Brain (FACT-Br) questionnaire in participants treated with HMPL-306 versus placebo",
+            "measure": "HRQoL (health-related quality of life)assessed by the FACT-Br (Functional Assessment of Cancer Therapy-Brain)questionnaire",
+            "timeFrame": "Up to approximately 30 months"
+          },
+          {
+            "description": "Plasma drug concentrations at each sampling time point",
+            "measure": "PK characteristics(plasma drug concentrations at each sampling time point)",
+            "timeFrame": "Up to approximately 6 months"
+          }
+        ]
+      },
+      "phase": [
+        "PHASE3"
+      ],
+      "posted": "2026-11-03",
+      "primary_completion": "2032-03",
+      "protocol": "2026-306-00CH1",
+      "registered": "2026-10-19",
+      "results": false,
+      "source": "ClinicalTrials.gov",
+      "start": "2026-11-20",
+      "status": "RECRUITING",
+      "title": "Ranosidenib (HMPL-306) in Participants With Postoperative Residual or Recurrent Grade 2 Glioma Harboring IDH1 or IDH2 Mutations (RANOVA)",
+      "updated": "2026-12-02",
+      "url": "https://clinicaltrials.gov/study/NCT07912398"
+    },
     "EU CTIS:2024-516369-36-00": {
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2025-01-15",
       "countries": [
         "Spain"
@@ -7820,7 +8215,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2025-02-27",
       "countries": [
         "Spain"
@@ -7884,7 +8279,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "",
       "countries": [
         "Japan"
@@ -7922,7 +8317,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T02:45:43+00:00",
+      "checked_at": "2026-12-02T13:55:29+00:00",
       "completion": "2027年02月28日",
       "countries": [
         "Japan"
@@ -7991,11 +8386,145 @@
           "start": "国内：登记人暂未填写该信息；",
           "status": "进行中 尚未招募",
           "title": "一项评价HMPL-306在携带IDH1或IDH2突变的术后残留或复发性2级脑胶质瘤参与者中的有效性和安全性的随机、双盲、安慰剂对照、多中心III期研究"
+        },
+        "ClinicalTrials.gov:NCT07912398": {
+          "completion": "2032-09",
+          "countries": [
+            "China"
+          ],
+          "eligibility": {
+            "eligibilityCriteria": "Inclusion Criteria:\n\n1. Have fully understood this study and voluntarily signed the ICF, willing to complete the planned visits, treatments, procedures, and laboratory tests during the study period;\n2. Age ≥18 years old;\n3. Patients with grade 2 oligodendroglioma or grade 2 astrocytoma;\n4. Have confirmed presence of IDH1 or IDH2 gene mutation, and obtained chromosome 1p/19q status;\n5. Have undergone at least 1 glioma surgery and have not received any other anti-glioma treatments, including chemotherapy and radiotherapy;\n6. Confirmed by BIRC, at least 1 measurable non-enhancing lesion meeting RANO 2.0 criteria using two-dimensional magnetic resonance imaging (MRI) measurement at screening;\n7. KPS ≥80;\n8. As judged by the investigator, life expectancy of ≥12 months;\n9. Adequate bone marrow, hepatic, renal, and coagulation function\n\nExclusion Criteria:\n\n1. Previously received any other anti-glioma treatment except for surgery, including chemotherapy, radiotherapy, targeted therapy, immunotherapy, or biological therapy, etc.;\n2. Participants assessed by the investigator as having high-risk factors, including but not limited to tumor involvement of the brainstem, or uncontrolled epilepsy;\n3. Participants with concurrent other malignant tumors or a history of other malignant tumors within 5 years prior to randomization (excluding cured basal or squamous cell carcinoma of the skin, carcinoma in situ of the cervix, and ductal carcinoma in situ of the breast, etc.);\n4. Women who are pregnant (positive pregnancy test before medication) or breastfeeding;\n5. Known allergy to any component of HMPL-306;\n6. Administration of uridine diphosphate glucuronosyltransferase (UGT) 1A1 inhibitors or UGT1A3 inhibitors less than 1 week or 5 half-lives (whichever is longer) prior to randomization; administration of strong inducers of CYP3A less than 2 weeks or 5 half-lives (whichever is longer) prior to randomization;\n7. Presence of diseases or conditions that affect drug absorption;\n8. Participants will be excluded if there is any other disease, mental abnormality, metabolic abnormality, physical examination abnormality, or laboratory parameter abnormality of significant clinical significance, etc., which, in the investigator's judgment, may affect the participant's compliance, or place the participant at high risk, or affect the interpretation of study results, or if there is reason to suspect that the participant has a disease or condition unsuitable for the use of the study drug.",
+            "healthyVolunteers": false,
+            "minimumAge": "18 Years",
+            "sex": "ALL",
+            "stdAges": [
+              "ADULT",
+              "OLDER_ADULT"
+            ]
+          },
+          "enrollment": {
+            "count": 210,
+            "type": "ESTIMATED"
+          },
+          "indications": [
+            "Grade 2 Astrocytoma or Oligodendroglioma With an IDH1 or IDH2 Mutation"
+          ],
+          "interventions": [
+            {
+              "armGroupLabels": [
+                "Ranosidenib tablet"
+              ],
+              "description": "Participants meeting all enrollment eligibility criteria will be randomized in a 1:1 ratio to receive Ranosidenib or placebo matched to Ranosidenib administered orally once daily (QD). Participants in Ranosidenib group will receive Ranosidenib 250 mg administered orally once daily (QD). Participants will continue to receive study drug treatment in 28-day cycles until BIRC-confirmed PD, death, occurrence of intolerable toxicity, et al, whichever occurs first.",
+              "name": "Ranosidenib tablet",
+              "otherNames": [
+                "HMPL-306 tablet"
+              ],
+              "type": "DRUG"
+            },
+            {
+              "armGroupLabels": [
+                "Placebo"
+              ],
+              "description": "Participants meeting all enrollment eligibility criteria will be randomized in a 1:1 ratio to receive Ranosidenib or placebo matched to Ranosidenib administered orally once daily (QD). Participants in placebo group will receive placebo matched to Ranosidenib administered orally once daily (QD). Participants will continue to receive study drug treatment in 28-day cycles until BIRC-confirmed PD, death, occurrence of intolerable toxicity, et al, whichever occurs first.\n\nParticipants in the placebo group with BIRC-confirmed PD, after evaluation, may cross over to the Ranosidenib group to receive Ranosidenib treatment.",
+              "name": "Placebo",
+              "type": "DRUG"
+            }
+          ],
+          "outcomes": {
+            "primaryOutcomes": [
+              {
+                "description": "PFS(progression-free survival ):The time from the date of randomization to the date of first disease progression (PD) confirmed by BIRC(Blinded Independent Review Committee) or death from any cause",
+                "measure": "PFS assessed by BIRC (according to Response Assessment in Neuro-Oncology [RANO] 2.0 criteria)",
+                "timeFrame": "Up to approximately 30 months"
+              }
+            ],
+            "secondaryOutcomes": [
+              {
+                "description": "TTNI(time to next intervention ):The time from the date of randomization to the date of first initiation of any subsequent anti-tumor therapy or all-cause death",
+                "measure": "TTNI",
+                "timeFrame": "Up to approximately 36 months"
+              },
+              {
+                "description": "TGR( tumor growth rate) :The time from the date of randomization to the date of first disease progression (PD) confirmed by BIRC or death from any cause",
+                "measure": "TGR",
+                "timeFrame": "every 6months,up to approximately 30 months"
+              },
+              {
+                "description": "Treatment-emergent adverse events (TEAEs) are defined as all adverse medical events that occur after participants receive the investigational medicinal product, which may manifest as symptoms, signs, diseases, or laboratory abnormalities, but are not necessarily causally related to the investigational medicinal product.",
+                "measure": "TEAEs",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "PFS ( progression-free survival) : the time from the date of randomization to the date of first PD confirmed by investigators or all-cause death",
+                "measure": "PFS assessed by Investigator",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "ORR(objective response rate),defined as the proportion of participants with best overall response of complete response (CR), partial response (PR), and minor response (MR)",
+                "measure": "ORR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "DCR(disease control rate), defined as the proportion of participants with best overall response of CR(complete response), PR(partial response), MR(minor response), and SD(Stable Disease )",
+                "measure": "DCR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "TTR(the time to response), defined as the time from the date of randomization to the date of first documented CR(complete response), PR(partial response), MR(minor response)",
+                "measure": "TTR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "DoR( duration of response), defined as the time from the date of first documented CR(complete response), PR(partial response), MR(minor response) to the date of first documented PD(Disease Progression) or death",
+                "measure": "DoR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "CR+PR rate(the proportion of complete response and partial response), defined as the proportion of participants with best overall response of CR(complete response), and PR(partial response)",
+                "measure": "(CR+PR) Rate",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Time to CR+PR, defined as the time from the date of randomization to the date of first documented CR(complete response), or PR(partial response)",
+                "measure": "Time to CR+PR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Duration of CR+PR, defined as the time from the date of first documented CR or PR to the date of first documented PD or death from any cause, whichever occurs first",
+                "measure": "Duration of CR+PR",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Overall survival (OS) :the time from the date of randomization to the date of all-cause death",
+                "measure": "OS",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "The health-related quality of life (HRQoL) will be evaluated using the Functional Assessment of Cancer Therapy-Brain (FACT-Br) questionnaire in participants treated with HMPL-306 versus placebo",
+                "measure": "HRQoL (health-related quality of life)assessed by the FACT-Br (Functional Assessment of Cancer Therapy-Brain)questionnaire",
+                "timeFrame": "Up to approximately 30 months"
+              },
+              {
+                "description": "Plasma drug concentrations at each sampling time point",
+                "measure": "PK characteristics(plasma drug concentrations at each sampling time point)",
+                "timeFrame": "Up to approximately 6 months"
+              }
+            ]
+          },
+          "phase": [
+            "PHASE3"
+          ],
+          "primary_completion": "2032-03",
+          "results": false,
+          "start": "2026-11-20",
+          "status": "RECRUITING",
+          "title": "Ranosidenib (HMPL-306) in Participants With Postoperative Residual or Recurrent Grade 2 Glioma Harboring IDH1 or IDH2 Mutations (RANOVA)"
         }
       },
-      "sequence": 1,
+      "sequence": 2,
       "tokens": [
         "id:CTR20263911",
+        "id:NCT07912398",
         "protocol:HMPL-306:202630600ch1"
       ]
     },
@@ -9919,5 +10448,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T02:45:43+00:00"
+  "updated_at": "2026-12-02T13:55:29+00:00"
 }
