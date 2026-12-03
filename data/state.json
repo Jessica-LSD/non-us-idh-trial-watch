@@ -1,31 +1,31 @@
 {
   "coverage": [
     {
-      "checked_at": "2026-12-02T13:55:14Z",
-      "detail": "7 directly captured CDE records. Last successful capture: 2026-10-30T11:02:20.273Z. The local browser inventory exposes Chrome only, with no in-app browser. The configured local CDE check could not run. No fresh registry observations or no-change claim. All existing records and original observed_at timestamps retained; last successful capture remains 2026-10-30T11:02:20.273Z. ChiCTR remains unverified.",
+      "checked_at": "2026-12-03T07:33:06+00:00",
+      "detail": "7 directly captured CDE records. Last successful capture: 2026-10-30T11:02:20.273Z. GitHub-hosted browser checks could not reach the CDE search form. The scheduled local-browser check is the update route. Retained records have their original capture dates; this is not a fresh no-change result.",
       "source": "China CDE / NMPA",
-      "status": "DEGRADED — local in-app browser unavailable; last verified capture retained"
+      "status": "Local browser capture available; hosted automation blocked"
     },
     {
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "detail": "2 matching trials. POST search with separate aliases and pagination, GET details. Undocumented public-portal API; schema validated each run. Results availability monitored; full document contents not monitored.",
       "source": "EU CTIS",
       "status": "verified: discovery + details"
     },
     {
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "detail": "13 matching studies with explicit non-US sites; API v2, all pages checked",
       "source": "ClinicalTrials.gov",
       "status": "verified: discovery + details"
     },
     {
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "detail": "2/2 known records read. New-trial discovery unsupported. ",
       "source": "Japan jRCT",
       "status": "verified: known records only"
     },
     {
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "detail": "0/1 known records read. New-trial discovery unsupported. HTTP Error 405: Not Allowed",
       "source": "China ChiCTR",
       "status": "DEGRADED / FAILED"
@@ -6375,7 +6375,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2026-07-16",
       "countries": [
         "Japan"
@@ -6468,7 +6468,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2022-12-30",
       "countries": [
         "China"
@@ -6574,7 +6574,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2027-02-28",
       "countries": [
         "Japan"
@@ -6687,7 +6687,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2025-02-27",
       "countries": [
         "Spain",
@@ -6810,7 +6810,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2025-01-15",
       "countries": [
         "Spain",
@@ -6957,7 +6957,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2030-12-01",
       "countries": [
         "Australia",
@@ -7235,7 +7235,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2025-03-26",
       "countries": [
         "Australia"
@@ -7422,7 +7422,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2024-08-15",
       "countries": [
         "China"
@@ -7554,7 +7554,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2032-01-10",
       "countries": [
         "China"
@@ -7686,7 +7686,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2025-07-02",
       "countries": [
         "China"
@@ -7773,7 +7773,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2027-12",
       "countries": [
         "China"
@@ -7882,7 +7882,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2029-09",
       "countries": [
         "Switzerland"
@@ -8005,7 +8005,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2032-09",
       "countries": [
         "China"
@@ -8152,7 +8152,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2025-01-15",
       "countries": [
         "Spain"
@@ -8215,7 +8215,7 @@
       "assets": [
         "HMPL-306"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2025-02-27",
       "countries": [
         "Spain"
@@ -8279,7 +8279,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "",
       "countries": [
         "Japan"
@@ -8317,7 +8317,7 @@
       "assets": [
         "safusidenib"
       ],
-      "checked_at": "2026-12-02T13:55:29+00:00",
+      "checked_at": "2026-12-03T07:34:09+00:00",
       "completion": "2027年02月28日",
       "countries": [
         "Japan"
@@ -10448,5 +10448,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T13:55:29+00:00"
+  "updated_at": "2026-12-03T07:34:09+00:00"
 }
